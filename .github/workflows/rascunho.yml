@@ -1,0 +1,44 @@
+# Monta o rascunho de uma versão nova, com os arquivos e o texto. Nunca publica: quem publica é a Samira, em Publish release.
+# Começa quando tools/publicar.py --rascunho envia o ramo "lancamento", que é apagado no fim.
+name: Preparar rascunho
+on:
+  push:
+    branches: [lancamento]
+permissions:
+  contents: write
+concurrency: lancamento
+jobs:
+  rascunho:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      CERTIFICADO: e56ccf5b5226898b41ca8dd74a835c50fc84d086ae88bd26c1b72ce872f3b2e5
+    steps:
+      - name: Conferir e montar
+        run: |
+          set -euo pipefail
+          parar() { echo "::error::$1"; exit 1; }
+          git clone -q --depth 1 --branch lancamento "https://github.com/$GH_REPO" pedido
+          cd pedido
+          [ "$(git rev-parse HEAD)" = "$GITHUB_SHA" ] || parar "Chegou um pedido mais novo."
+          cd lancamento
+
+          versao=$(jq -er .versao versao.json)
+          [[ $versao =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || parar "Número de versão estranho."
+          ferramentas=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
+          "$ferramentas/apksigner" verify --print-certs --min-sdk-version 30 Cinelogic.apk > assinatura.txt || parar "O APK não tem assinatura válida."
+          grep -q "$CERTIFICADO" assinatura.txt || parar "O APK não foi assinado com a chave do Cinelogic."
+          "$ferramentas/aapt2" dump badging Cinelogic.apk > conteudo.txt
+          grep -q "versionCode='$(jq -er .codigo versao.json)' versionName='$versao'" conteudo.txt || parar "O APK é de outra versão."
+          grep -q "$(sha256sum Cinelogic.apk | cut -d' ' -f1)" notas.md || parar "O texto é de outro APK."
+
+          # Um rascunho antigo da mesma versão é trocado. Uma versão já publicada não é tocada.
+          estado=$(gh release list --limit 100 --json tagName,isDraft --jq ".[] | select(.tagName == \"v$versao\") | .isDraft")
+          [ "$estado" != false ] || parar "A $versao já foi publicada."
+          if [ "$estado" = true ]; then gh release delete "v$versao" --yes; fi
+          gh release create "v$versao" Cinelogic.apk versao.json --draft --target main --title "Cinelogic $versao" --notes-file notas.md
+
+          gh api -X DELETE "repos/$GH_REPO/git/refs/heads/lancamento"
+          echo "Rascunho da $versao pronto: https://github.com/$GH_REPO/releases" >> "$GITHUB_STEP_SUMMARY"
