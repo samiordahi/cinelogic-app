@@ -6,13 +6,15 @@
 
 **Grátis · Sem anúncio · Sem cadastro · Android 11 ou mais novo**
 
-[Como instalar](#como-instalar) · [Looks](#looks) · [Como atualizar](#como-atualizar) · [Privacidade](#privacidade) · [Créditos](#créditos) · [Novidades](https://github.com/samiordahi/cinelogic-app/releases)
+[Como instalar](#como-instalar) · [Looks](#looks) · [Como atualizar](#como-atualizar) · [Privacidade](#privacidade) · [Inspiração](#inspiração) · [Créditos](#créditos) · [Novidades](https://github.com/samiordahi/cinelogic-app/releases)
 
 </div>
 
 ---
 
 O Cinelogic transforma o celular numa câmera de verdade, com roldanas que giram, botões que afundam e som em cada peça. Gire, escolha o clima do filme e dispare. **O que você vê no visor é a foto que fica.**
+
+> **Projeto independente.** O Cinelogic é uma interpretação para Android inspirada no [(Not Boring) Camera](https://notbor.ing/product/camera), app de iPhone e iPad da Not Boring Software. Não é um produto dela, nem tem ligação ou aprovação dela. [Saiba mais](#inspiração)
 
 ## Como instalar
 
@@ -105,7 +107,37 @@ Prefere receber por e-mail? No alto desta página, toque em **Watch > Custom > R
 
 [**Conte aqui**](https://github.com/samiordahi/cinelogic-app/issues/new/choose) (precisa de conta no GitHub). As mensagens são públicas, então não coloque fotos nem informações particulares.
 
+## Inspiração
+
+O Cinelogic nasceu da admiração por um app de iPhone e iPad: o **[(Not Boring) Camera](https://notbor.ing/product/camera)**, da **Not Boring Software**. A câmera 3D que ocupa a tela, com roldanas, sons e cores trocáveis, e o clima de filme aplicado na hora do clique vêm dessa ideia, e o mérito dela é deles. Se você tem iPhone, conheça o original.
+
+**O que foi feito do zero para o Android**
+
+- **Código:** escrito em Kotlin, para a câmera do Android. Nenhuma parte do app original foi aberta, copiada ou convertida.
+- **Corpo 3D, sons e ícones:** desenhados e gerados para o Cinelogic. Nenhum arquivo do original foi usado.
+- **Look Cinema:** feito pela Samira e afinado com fotos dela, em busca do mesmo clima de cinema. Nenhum arquivo de cor do original foi usado.
+
+**O que o Cinelogic faz do jeito dele**
+
+- **Visor calibrado para cada celular:** o app compara o visor com o dado do sensor, lente por lente, e corrige o visor até ele bater com a foto.
+- **Só mostra o que existe:** lentes, ISO e velocidades são lidos do seu aparelho.
+- **Perfis do Lightroom viram looks:** além de `.cube`, ele lê `.xmp`.
+- **Com look, sem look ou as duas:** você escolhe o que cada clique guarda.
+- **Em português, com um Guia completo:** feito para quem nunca mexeu em ISO.
+- **Grátis por inteiro:** não há versão paga nem recurso bloqueado.
+
+"Not Boring" e "(Not Boring) Camera" são nomes dos seus donos, citados aqui só para dar o crédito. Se você representa a Not Boring Software, ou é autor de algo que está aqui, e quer pedir uma mudança, [abra uma conversa](https://github.com/samiordahi/cinelogic-app/issues/new/choose).
+
+<details>
+<summary><b>In English</b></summary>
+<br>
+
+Cinelogic is an independent, free Android camera app inspired by [(Not Boring) Camera](https://notbor.ing/product/camera) for iPhone. It is not made by, affiliated with or endorsed by Not Boring Software. The code, 3D model, sounds and icons were made from scratch for Cinelogic, and no files from the original app were used. All trademarks belong to their owners. If you represent Not Boring Software, or own something shown here, and would like something changed, please [open an issue](https://github.com/samiordahi/cinelogic-app/issues/new/choose).
+</details>
+
 ## Créditos
+
+- **Inspiração**: [(Not Boring) Camera](https://notbor.ing/product/camera), da Not Boring Software.
 
 - **Cinelogic** e o look **Cinema**: Samira ([@samiordahi](https://github.com/samiordahi)).
 - **JR2-1 a JR2-10**: criados por **JR2 (Júnior)**. Entram no app exatamente como ele fez, e os direitos sobre eles são do autor.

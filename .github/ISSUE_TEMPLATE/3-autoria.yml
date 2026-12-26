@@ -1,0 +1,11 @@
+name: Autoria e créditos / Rights and credits
+description: Você é autor ou representa a dona de algo que aparece aqui. / You own something shown here.
+labels: ["autoria"]
+body:
+  - type: textarea
+    id: pedido
+    attributes:
+      label: O que deve mudar? / What should change?
+      description: Diga o que é seu e o que prefere, corrigir o crédito ou tirar. / Tell us what is yours and whether to fix the credit or remove it.
+    validations:
+      required: true
