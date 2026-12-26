@@ -1,0 +1,27 @@
+name: Algo deu errado
+description: O app fechou, a foto saiu estranha ou a instalação não funcionou.
+labels: ["problema"]
+body:
+  - type: markdown
+    attributes:
+      value: Esta conversa é pública. Não coloque fotos nem informações particulares.
+  - type: input
+    id: celular
+    attributes:
+      label: Qual é o celular?
+      placeholder: "Ex.: Galaxy S25, Android 16"
+    validations:
+      required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: O que aconteceu?
+      description: O que você fez, o que esperava e o que apareceu.
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostico
+    attributes:
+      label: Diagnóstico (opcional, ajuda muito)
+      description: No app, abra Ajustes > Diagnóstico > Enviar e cole o texto aqui. Ele não tem dado pessoal.
+      render: text
