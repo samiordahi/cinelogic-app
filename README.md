@@ -6,7 +6,7 @@
 
 **Grátis · Sem anúncio · Sem cadastro · Android 11 ou mais novo**
 
-[Como instalar](#como-instalar) · [Looks](#looks) · [Como atualizar](#como-atualizar) · [Privacidade](#privacidade) · [Inspiração](#inspiração) · [Créditos](#créditos) · [Novidades](https://github.com/samiordahi/cinelogic-app/releases)
+[Como instalar](#como-instalar) · [Diferenciais](#diferenciais) · [Looks](#looks) · [Como atualizar](#como-atualizar) · [Privacidade](#privacidade) · [Inspiração](#inspiração) · [Créditos](#créditos) · [Novidades](https://github.com/samiordahi/cinelogic-app/releases)
 
 </div>
 
@@ -58,14 +58,40 @@ Não. O Cinelogic é só para Android.
 | 🖼️ **Looks em fotos antigas** | Importe imagens da galeria, até de outras câmeras, e aplique o look que quiser. |
 | ➕ **Seus próprios looks** | Adicione arquivos `.cube` ou perfis `.xmp` do Lightroom, com o nome que preferir. |
 | 💾 **Você decide o que salvar** | Com look, sem look ou as duas. JPEG, HEIC e DNG para editar no Lightroom. |
-| 🎨 **Câmera da sua cor** | Oito combinações prontas, ou monte a sua peça por peça. |
+| 🎨 **Câmera da sua cor** | Oito combinações prontas, ou monte a sua peça por peça, em qualquer cor. |
+| 💬 **Comunidade** | Sugira, vote no que vem primeiro e troque looks e cores com outras pessoas. Sem conta. |
 | 📖 **Guia dentro do app** | Para que serve cada coisa, com receitas para retrato, pôr do sol, noite, comida e viagem. |
 
 <div align="center">
-<img src="imagens/telas.webp" alt="Quatro telas do app: a introdução, o Guia, a página de um look e os Ajustes." width="100%">
+<img src="imagens/telas.webp" alt="Quatro telas do app: o Ajuste rápido sobre a câmera, a introdução, a página de um look no Guia e os Ajustes." width="100%">
 </div>
 
 > As lentes e os ajustes que aparecem são os que o seu celular libera para outros apps. Isso muda de modelo para modelo.
+
+## Diferenciais
+
+O Cinelogic nasceu da minha paixão pelo [(Not Boring) Camera](https://notbor.ing/product/camera). Mas eu não quis só trazer aquela ideia para o Android: coloquei também o que eu sentia falta. **Isto é o que você encontra aqui e não aparece no guia do app original:**
+
+| | |
+|---|---|
+| 💬 **Uma comunidade dentro do app** | Sugira uma função, vote nas dos outros e acompanhe o que está planejado, em desenvolvimento ou pronto. O mais votado sobe na lista. |
+| 🎁 **Biblioteca de looks e cores** | Envie os seus, veja os de outras pessoas e use na sua câmera com um toque. Eu confiro cada um antes de aparecer. |
+| 🎞️ **Duas fotos no mesmo clique** | Guarde a versão com look e a crua, lado a lado na galeria. Ou só uma delas: a escolha está a um toque. |
+| 🪄 **Perfis do Lightroom viram looks** | Além do `.cube`, o app lê arquivos `.xmp`. |
+| 🖼️ **O mesmo look em várias fotos** | Escolha um grupo de fotos da galeria, ajuste a intensidade e salve todas de uma vez. As originais continuam como estavam. |
+| 📖 **Guia e receitas dentro do app** | Para que serve cada peça, quando usar cada look e o passo a passo para retrato, pôr do sol, noite, comida e viagem. |
+| 🇧🇷 **Em português** | Escrito para quem nunca mexeu em ISO. |
+| 🤖 **Para Android** | O original é para iPhone e iPad. |
+
+<div align="center">
+<img src="imagens/diferenciais.webp" alt="Quatro telas do app: cores publicadas na Comunidade, a criação de cores com barras, o envio de um look a partir de um arquivo e o Guia." width="100%">
+
+<sub>Na imagem, os itens da Comunidade são exemplos.</sub>
+</div>
+
+E tudo é liberado: não existe versão paga.
+
+<sub>Comparação feita em 26 de dezembro de 2026 com o [guia público](https://support.notbor.ing/camera) e a [página do app original na App Store](https://apps.apple.com/us/app/not-boring-camera/id6737783441). Ele continua evoluindo e também tem coisas que o Cinelogic não tem, como recortar a foto e escolher a proporção dela. Viu algo desatualizado? [Avise](https://github.com/samiordahi/cinelogic-app/issues/new/choose).</sub>
 
 ## Looks
 
@@ -99,13 +125,16 @@ Prefere receber por e-mail? No alto desta página, toque em **Watch > Custom > R
 ## Privacidade
 
 - **As fotos ficam no seu celular.** O app não envia nenhuma foto para lugar nenhum e não grava a localização nelas.
-- **Sem conta, sem anúncio e sem coleta de dados.**
+- **Sem conta e sem anúncio.**
 - **Uma permissão só:** a da câmera.
-- **Internet só para uma coisa:** olhar, uma vez por dia, se saiu versão nova nesta página. Dá para desligar em **Ajustes**.
+- **Internet para duas coisas:** olhar, uma vez por dia, se saiu versão nova nesta página (dá para desligar em **Ajustes**) e abrir a Comunidade, só quando você entra nela.
+- **Na Comunidade, só vai o que você publicar:** o texto, o apelido que escolher, o look ou as cores e, se deixar ligado, o modelo do celular. Um número sorteado garante um voto por pessoa. Tudo ali é público e fica no Firebase, do Google. Você pode apagar o que publicou.
 
 ## Deu problema ou teve uma ideia?
 
-[**Conte aqui**](https://github.com/samiordahi/cinelogic-app/issues/new/choose) (precisa de conta no GitHub). As mensagens são públicas, então não coloque fotos nem informações particulares.
+No app, abra **Ajustes > Comunidade**. Dá para sugerir, votar, contar um problema e ver o que já está sendo feito, sem criar conta. Lá também ficam looks e cores feitos por quem usa o Cinelogic.
+
+O app nem abre? [**Conte aqui**](https://github.com/samiordahi/cinelogic-app/issues/new/choose) (precisa de conta no GitHub). As mensagens são públicas, então não coloque fotos nem informações particulares.
 
 ## Inspiração
 
@@ -121,10 +150,7 @@ O Cinelogic nasceu da admiração por um app de iPhone e iPad: o **[(Not Boring)
 
 - **Visor calibrado para cada celular:** o app compara o visor com o dado do sensor, lente por lente, e corrige o visor até ele bater com a foto.
 - **Só mostra o que existe:** lentes, ISO e velocidades são lidos do seu aparelho.
-- **Perfis do Lightroom viram looks:** além de `.cube`, ele lê `.xmp`.
-- **Com look, sem look ou as duas:** você escolhe o que cada clique guarda.
-- **Em português, com um Guia completo:** feito para quem nunca mexeu em ISO.
-- **Grátis por inteiro:** não há versão paga nem recurso bloqueado.
+- **Ideias próprias:** estão em [Diferenciais](#diferenciais).
 
 "Not Boring" e "(Not Boring) Camera" são nomes dos seus donos, citados aqui só para dar o crédito. Se você representa a Not Boring Software, ou é autor de algo que está aqui, e quer pedir uma mudança, [abra uma conversa](https://github.com/samiordahi/cinelogic-app/issues/new/choose).
 
